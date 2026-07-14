@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'Oakes Grotesk';
+  src: url('https://cdn.prod.website-files.com/6a4a4465a5e26000fedd30ff/6a564a16404ee9d23ebcb9c4_Oakes%20Grotesk%20Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
